@@ -62,3 +62,7 @@ https://netflix-clone-12de9.web.app/
 ## 🙋‍♀️ **Author**
 
 [Tasmia Rahman](https://github.com/tasmiarahmantanjin)
+## Setup
+
+1. Copy `.env.example` to `.env` and add your TMDB API key.
+2. `npm install`, then `npm start` (dev server on http://localhost:3000) or `npm run build`.

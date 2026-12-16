@@ -1,7 +1,6 @@
-// Store the APU Key
-//Typically we need to store in {process.env.API_KEY}
+// TMDB API key, read from .env (see .env.example)
 
-const API_KEY = "fc256b019faf89abcab5dbcb915bc762";
+const API_KEY = import.meta.env.VITE_TMDB_API_KEY;
 
 const requests = {
 	fetchTrending: `/trending/all/week?api_key=${API_KEY}&language=en-US`,
